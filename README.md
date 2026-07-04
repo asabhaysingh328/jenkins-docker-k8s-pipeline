@@ -1,6 +1,6 @@
 # myapp
 
-**Jenkins pipeline script is a classic CI/CD flow: it pulls code from GitHub, builds a Docker image, pushes it to Docker Hub, and then deploys it into Kubernetes (Minikube). GitHub’s role here is to host  application source code (`myapp` repo), which Jenkins clones at the start of every run. Docker Hub is used as the container registry, and Kubernetes is the runtime environment where the app is deployed and scaled.**
+**Jenkins pipeline script is a classic CI/CD flow: it pulls code from GitHub, builds a Docker image, pushes it to Docker Hub, and then deploys it into Kubernetes (Minikube). GitHub’s role here is to host  application source code (`jenkins-docker-k8s-pipeline` repo), which Jenkins clones at the start of every run. Docker Hub is used as the container registry, and Kubernetes is the runtime environment where the app is deployed and scaled.**
 
 ---
 
